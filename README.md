@@ -7,14 +7,13 @@ this is forked just to works without P2P extension (Torrentio)
 
 1. Open **Nuvio** app
 2. Go to **Settings → Content & Discovery
-3.  → Plugins **
-
-
-4. Add this repository URL:
+3.  → Plugins
+4.  
+5. Add this repository URL:
    ```
    https://raw.githubusercontent.com/Liikevin77/NuviOnlyH/main/manifest.json
    ```
-5. Enable the scrapers you want to use
+6. Enable the scrapers you want to use
 
 If you want to use the manifest wihout Anime 
 
