@@ -19,7 +19,7 @@ without P2P extension (Torrentio) and without Anime content 🚫
 
 Installation
 Open Nuvio app
-Go to Settings → Local Scrapers
+Go to Settings → Content & Discovery → Plugins
 Add this repository URL:
 
 
