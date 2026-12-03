@@ -6,7 +6,7 @@ this is forked just to works without P2P extension (Torrentio)
 ## Installation
 
 1. Open **Nuvio** app
-2. Go to **Settings → Local Scrapers**
+2. Go to **Settings → Content & Discovery → Plugins **
 3. Add this repository URL:
    ```
    https://raw.githubusercontent.com/Liikevin77/NuviOnlyH/main/manifest.json
